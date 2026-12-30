@@ -17,7 +17,27 @@ h1,h2,h3,p{margin:0;text-wrap:pretty}h2{font-size:clamp(26px,3.4vw,36px);font-we
 img,svg{display:block;max-width:100%}a{color:inherit}
 :focus-visible{outline:3px solid var(--hot);outline-offset:3px}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
-</style></head><body>
+</style><style>
+html:not(.ok) :is(header,main,footer){display:none}html.ok #gate{display:none}
+#gate{min-height:100vh;min-height:100dvh;background:var(--mid);display:grid;place-items:center;padding:24px 16px}
+#gate>div{width:100%;max-width:460px;background:#fff;border-radius:18px;overflow:hidden;box-shadow:0 14px 40px rgba(14,90,115,.22)}
+#gate .art{background:var(--water);padding:14px 20px;max-height:210px}
+#gate form{padding:26px 28px 30px;display:grid;gap:14px}
+#gate h2{font-size:26px}#gate h2 span{display:inline-block}#gate label{font-weight:700;margin-top:4px}
+#pw{width:100%;min-height:50px;padding:0 14px;font-family:inherit;font-size:18px;color:var(--ink);background:#fff;border:2px solid var(--deep);border-radius:10px}
+#enter{min-height:50px;border:0;border-radius:10px;background:var(--hot);color:#fff;font-family:inherit;font-size:17px;font-weight:700;line-height:1;cursor:pointer}#enter:hover{filter:brightness(1.1)}
+#gate .show{font-weight:400;margin:0;display:flex;align-items:center;gap:8px;min-height:32px}#show{width:20px;height:20px;accent-color:var(--deep)}
+#err{color:var(--hot);font-weight:700;min-height:1.6em}
+</style>
+<script>try{if(localStorage.getItem('shanyi-2026-pass')==='0ca3ef0cf2c4bfd20fe3ef9461ef9fc093ed7c68d0e8d34e3f1c1a5dc03679c8')document.documentElement.classList.add('ok')}catch(e){}</script>
+</head><body>
+<section id="gate"><div><svg class="art" viewBox="0 0 600 340" role="img" aria-label="AI 晶片的線路連向三代家族成員與傳承個案資料夾">
+<g fill="none" stroke="#0e5a73" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M128 118v-16M128 222v16"/><path d="M152 118v-16M152 222v16"/><path d="M176 118v-16M176 222v16"/><path d="M200 118v-16M200 222v16"/><path d="M112 134h-16M216 134h16"/><path d="M112 158h-16M216 158h16"/><path d="M112 182h-16M216 182h16"/><path d="M112 206h-16M216 206h16"/>
+<path d="M232 158h60l34-84h34M232 182h128M232 206h46l40 74h42"/><path d="M416 74h34v106M416 182h34M416 280h34v-100h30"/></g>
+<rect x="112" y="118" width="104" height="104" rx="16" fill="#0e4a60"/><path d="M112 190l104-60v76a16 16 0 0 1-16 16h-72a16 16 0 0 1-16-16z" fill="#0a3a4d"/><text x="164" y="187" text-anchor="middle" font-size="46" font-weight="800" fill="#fff">AI</text>
+<g transform="translate(388 74) scale(1.05)"><circle r="34" fill="#fff"/><circle cy="-8" r="11" fill="#0e5a73"/><path d="M-20 21a20 18 0 0 1 40 0a34 34 0 0 1-40 0z" fill="#0e5a73"/></g><g transform="translate(388 182) scale(1.05)"><circle r="34" fill="#fff"/><circle cy="-8" r="11" fill="#2b93b3"/><path d="M-20 21a20 18 0 0 1 40 0a34 34 0 0 1-40 0z" fill="#2b93b3"/></g><g transform="translate(388 284) scale(1.05)"><circle r="34" fill="#fff"/><circle cy="-8" r="11" fill="#e0683c"/><path d="M-20 21a20 18 0 0 1 40 0a34 34 0 0 1-40 0z" fill="#e0683c"/></g>
+<path d="M470 128h36l12 14h58a10 10 0 0 1 10 10v82h-126v-96a10 10 0 0 1 10-10z" fill="#0e5a73"/><rect x="476" y="112" width="92" height="100" rx="5" fill="#fff"/><path d="M490 134h40M490 150h62M490 166h52" stroke="#8fcfe2" stroke-width="6" stroke-linecap="round"/>
+<path d="M456 176h134l-10 66a10 10 0 0 1-10 8h-94a10 10 0 0 1-10-8z" fill="#e0683c"/><text x="523" y="220" text-anchor="middle" font-size="24" font-weight="800" fill="#fff">個案</text></svg><form id="gf"><h2><span>2026善一傳承</span><span>AI+個案</span><span>線上應用課</span></h2><p>這裡是 2026 年學員專區，請輸入課程密碼。</p><label for="pw">課程密碼</label><input id="pw" type="password" autocomplete="current-password" autocapitalize="off" spellcheck="false" aria-describedby="err" required><label class="show"><input id="show" type="checkbox">顯示密碼</label><button id="enter">進入課程</button><p id="err" role="alert"></p><noscript><p>請開啟瀏覽器的 JavaScript 後再重新整理。</p></noscript></form></div></section>
 <style>
 header{background:var(--mid)}
 header .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.85fr);align-items:center;gap:24px;padding-block:22px}
@@ -62,7 +82,7 @@ nav a{flex:none;min-height:44px;padding:9px 16px;border-radius:22px;background:v
 .mh{font-size:22px;font-weight:700;line-height:1;color:var(--deep)}.mh b{font-size:68px;font-weight:900;letter-spacing:-.03em;margin-right:4px}.mh small{display:block;font-size:15px;font-weight:500;color:var(--soft);margin-top:10px}
 .row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
 .wide{grid-column:1/-1;position:relative}
-.card button{margin:0 18px 16px;min-height:44px;font:500 15px/1 inherit;font-family:inherit;color:var(--deep);background:#fff;border:2px solid var(--mid);border-radius:10px;cursor:pointer}
+.card button{margin:0 18px 16px;min-height:44px;font-family:inherit;font-size:15px;font-weight:500;line-height:1;color:var(--deep);background:#fff;border:2px solid var(--mid);border-radius:10px;cursor:pointer}
 .card button:hover{background:var(--pale)}.card button[aria-pressed=true]{background:var(--deep);border-color:var(--deep);color:#fff}
 @media(min-width:601px){.wide a{flex-direction:row}.wide img{width:calc(50% - 11px);align-self:start}.wide .tx{padding:22px 22px 76px}.wide button{position:absolute;right:4px;bottom:0;left:calc(50% - 7px)}}
 @media(max-width:900px){.month{grid-template-columns:1fr;gap:14px}.mh{display:flex;align-items:baseline;gap:4px}.mh b{font-size:48px}.mh small{margin:0 0 0 10px}}
@@ -78,4 +98,13 @@ const bs=[...document.querySelectorAll('button[data-n]')];
 const draw=()=>{bs.forEach(b=>{const on=s.includes(b.dataset.n);b.setAttribute('aria-pressed',on);b.textContent=on?'✓ 已複習':'標記已複習'});
 document.getElementById('prog').textContent=s.length?`已複習 ${s.length}／20 堂`:'共 20 堂課，由新到舊排列'};
 bs.forEach(b=>b.addEventListener('click',()=>{const n=b.dataset.n;s=s.includes(n)?s.filter(x=>x!==n):[...s,n];try{localStorage.setItem(K,JSON.stringify(s))}catch(e){}draw()}));draw();
+}</script><script>{
+const P='0ca3ef0cf2c4bfd20fe3ef9461ef9fc093ed7c68d0e8d34e3f1c1a5dc03679c8',f=document.getElementById('gf'),pw=document.getElementById('pw'),er=document.getElementById('err');
+document.getElementById('show').addEventListener('change',e=>{pw.type=e.target.checked?'text':'password'});
+pw.addEventListener('input',()=>{er.textContent=''});
+f.addEventListener('submit',async e=>{e.preventDefault();
+const b=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(pw.value.trim().toLowerCase()));
+if([...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,'0')).join('')!==P){er.textContent='密碼不正確，請再試一次。';pw.select();return}
+try{localStorage.setItem('shanyi-2026-pass',P)}catch(e){}
+document.documentElement.classList.add('ok');scrollTo(0,0)});
 }</script></body></html>
